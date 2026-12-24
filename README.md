@@ -1,4 +1,4 @@
-# FreSH
+# Frequency-Decomposed Style Hallucination for Domain-Generalized Semantic Segmentation - FreSH
 
 ## Setup
 
