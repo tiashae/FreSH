@@ -84,7 +84,7 @@ python tools/select_checkpoint.py configs/fresh_mitb5_gta5.py work_dirs/fresh_mi
 
 ## Checkpoint evaluation
 
-Download into `checkpoint/`: [mitb5_seed1_wdpick.pth](https://drive.google.com/file/d/1T5n42TGrV2DfVS65sRdkjCPF3j6LvUbJ/view?usp=sharing), [mitb5_seed2_wdpick.pth](https://drive.google.com/file/d/1l7jM_H3Occ2G1PEugZUnAVmRqsmJlau4/view?usp=sharing).
+Download into `checkpoint/`: [mitb5_seed1_wdpick.pth](https://drive.google.com/file/d/1T5n42TGrV2DfVS65sRdkjCPF3j6LvUbJ/view?usp=sharing), [mitb5_seed2_wdpick.pth](https://drive.google.com/file/d/1l7jM_H3Occ2G1PEugZUnAVmRqsmJlau4/view?usp=sharing), [mitb5_seed3_wdpick.pth](https://drive.google.com/file/d/1nUt__FFDMQB_G9cFbw72JZra-9ZdFBDA/view?usp=sharing)
 
 ```
 python tools/test.py configs/fresh_mitb5_gta5.py checkpoint/mitb5_seed2_wdpick.pth --dataset cityscapes/bdd100k/mapillary
