@@ -1,0 +1,27 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+--find-links https://download.openmmlab.com/mmcv/dist/cu118/torch2.0/index.html
+torch==2.0.1+cu118
+torchvision==0.15.2+cu118
+numpy==1.26.4
+setuptools==69.5.1
+mmcv==2.0.0
+mmengine==0.10.7
+mmsegmentation==1.2.2
+mmdet==3.3.0
+xformers==0.0.20
+peft==0.11.1
+timm==1.0.28
+transformers==4.42.4
+ftfy==6.3.1
+regex
+einops
+scipy
+matplotlib
+pycocotools
+shapely
+terminaltables
+prettytable
+cityscapesscripts==2.2.0
+tensorboard==2.22.0
+pillow
+tqdm
